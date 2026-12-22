@@ -1,0 +1,155 @@
+{
+  "cities": [
+    {
+      "city": "Jakarta",
+      "slug": "jakarta",
+      "country": "Indonesia",
+      "club_count": 10
+    },
+    {
+      "city": "Singapore",
+      "slug": "singapore",
+      "country": "Singapore",
+      "club_count": 10
+    },
+    {
+      "city": "Kuala Lumpur",
+      "slug": "kuala-lumpur",
+      "country": "Malaysia",
+      "club_count": 10
+    },
+    {
+      "city": "Manila",
+      "slug": "manila",
+      "country": "Philippines",
+      "club_count": 10
+    },
+    {
+      "city": "Bangkok",
+      "slug": "bangkok",
+      "country": "Thailand",
+      "club_count": 10
+    },
+    {
+      "city": "Hong Kong",
+      "slug": "hong-kong",
+      "country": "Hong Kong",
+      "club_count": 10
+    },
+    {
+      "city": "Tokyo",
+      "slug": "tokyo",
+      "country": "Japan",
+      "club_count": 10
+    },
+    {
+      "city": "Osaka",
+      "slug": "osaka",
+      "country": "Japan",
+      "club_count": 10
+    },
+    {
+      "city": "Kyoto",
+      "slug": "kyoto",
+      "country": "Japan",
+      "club_count": 10
+    },
+    {
+      "city": "Fukuoka",
+      "slug": "fukuoka",
+      "country": "Japan",
+      "club_count": 10
+    },
+    {
+      "city": "Sydney",
+      "slug": "sydney",
+      "country": "Australia",
+      "club_count": 10
+    },
+    {
+      "city": "Melbourne",
+      "slug": "melbourne",
+      "country": "Australia",
+      "club_count": 10
+    },
+    {
+      "city": "Cebu",
+      "slug": "cebu",
+      "country": "Philippines",
+      "club_count": 7
+    },
+    {
+      "city": "Penang",
+      "slug": "penang",
+      "country": "Malaysia",
+      "club_count": 4
+    },
+    {
+      "city": "Davao",
+      "slug": "davao",
+      "country": "Philippines",
+      "club_count": 3
+    },
+    {
+      "city": "Seoul",
+      "slug": "seoul",
+      "country": "South Korea",
+      "club_count": 3
+    },
+    {
+      "city": "Ho Chi Minh City",
+      "slug": "ho-chi-minh-city",
+      "country": "Vietnam",
+      "club_count": 2
+    },
+    {
+      "city": "Taipei",
+      "slug": "taipei",
+      "country": "Taiwan",
+      "club_count": 2
+    },
+    {
+      "city": "Taoyuan",
+      "slug": "taoyuan",
+      "country": "Taiwan",
+      "club_count": 2
+    },
+    {
+      "city": "Chiayi",
+      "slug": "chiayi",
+      "country": "Taiwan",
+      "club_count": 2
+    },
+    {
+      "city": "Phuket",
+      "slug": "phuket",
+      "country": "Thailand",
+      "club_count": 1
+    },
+    {
+      "city": "New Taipei",
+      "slug": "new-taipei",
+      "country": "Taiwan",
+      "club_count": 1
+    },
+    {
+      "city": "Tainan",
+      "slug": "tainan",
+      "country": "Taiwan",
+      "club_count": 1
+    },
+    {
+      "city": "Goyang",
+      "slug": "goyang",
+      "country": "South Korea",
+      "club_count": 1
+    },
+    {
+      "city": "Bali",
+      "slug": "bali",
+      "country": "Indonesia",
+      "club_count": 1
+    }
+  ],
+  "source": "https://hostelgym.com"
+}
