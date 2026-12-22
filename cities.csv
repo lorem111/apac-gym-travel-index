@@ -1,26 +1,26 @@
 city,country,mapped_anytime_fitness_clubs,interactive_globe_url,nomad_fitness_guide_url
-Jakarta,Indonesia,10,https://hostelgym.com/cities/jakarta,https://stayandlift.com/city/jakarta
-Singapore,Singapore,10,https://hostelgym.com/cities/singapore,https://stayandlift.com/city/singapore
-Kuala Lumpur,Malaysia,10,https://hostelgym.com/cities/kuala-lumpur,https://stayandlift.com/city/kuala-lumpur
-Manila,Philippines,10,https://hostelgym.com/cities/manila,https://stayandlift.com/city/manila
-Bangkok,Thailand,10,https://hostelgym.com/cities/bangkok,https://stayandlift.com/city/bangkok
-Hong Kong,Hong Kong,10,https://hostelgym.com/cities/hong-kong,https://stayandlift.com/city/hong-kong
-Tokyo,Japan,10,https://hostelgym.com/cities/tokyo,https://stayandlift.com/city/tokyo
-Osaka,Japan,10,https://hostelgym.com/cities/osaka,https://stayandlift.com/city/osaka
-Kyoto,Japan,10,https://hostelgym.com/cities/kyoto,https://stayandlift.com/city/kyoto
-Fukuoka,Japan,10,https://hostelgym.com/cities/fukuoka,https://stayandlift.com/city/fukuoka
-Sydney,Australia,10,https://hostelgym.com/cities/sydney,https://stayandlift.com/city/sydney
-Melbourne,Australia,10,https://hostelgym.com/cities/melbourne,https://stayandlift.com/city/melbourne
-Cebu,Philippines,7,https://hostelgym.com/cities/cebu,https://stayandlift.com/city/cebu
-Penang,Malaysia,4,https://hostelgym.com/cities/penang,https://stayandlift.com/city/penang
-Davao,Philippines,3,https://hostelgym.com/cities/davao,https://stayandlift.com/city/davao
-Seoul,South Korea,3,https://hostelgym.com/cities/seoul,https://stayandlift.com/city/seoul
-Ho Chi Minh City,Vietnam,2,https://hostelgym.com/cities/ho-chi-minh-city,https://stayandlift.com/city/ho-chi-minh-city
-Taipei,Taiwan,2,https://hostelgym.com/cities/taipei,https://stayandlift.com/city/taipei
-Taoyuan,Taiwan,2,https://hostelgym.com/cities/taoyuan,https://stayandlift.com/city/taoyuan
-Chiayi,Taiwan,2,https://hostelgym.com/cities/chiayi,https://stayandlift.com/city/chiayi
-Phuket,Thailand,1,https://hostelgym.com/cities/phuket,https://stayandlift.com/city/phuket
-New Taipei,Taiwan,1,https://hostelgym.com/cities/new-taipei,https://stayandlift.com/city/new-taipei
-Tainan,Taiwan,1,https://hostelgym.com/cities/tainan,https://stayandlift.com/city/tainan
-Goyang,South Korea,1,https://hostelgym.com/cities/goyang,https://stayandlift.com/city/goyang
-Bali,Indonesia,1,https://hostelgym.com/cities/bali,https://stayandlift.com/city/bali
+Jakarta,Indonesia,10,https://hostelgym.com/city/jakarta,https://stayandlift.com/destinations/jakarta
+Singapore,Singapore,10,https://hostelgym.com/city/singapore,https://stayandlift.com/destinations/singapore
+Kuala Lumpur,Malaysia,10,https://hostelgym.com/city/kuala-lumpur,https://stayandlift.com/destinations/kuala-lumpur
+Manila,Philippines,10,https://hostelgym.com/city/manila,https://stayandlift.com/destinations/manila
+Bangkok,Thailand,10,https://hostelgym.com/city/bangkok,https://stayandlift.com/destinations/bangkok
+Hong Kong,Hong Kong,10,https://hostelgym.com/city/hong-kong,https://stayandlift.com/destinations/hong-kong
+Tokyo,Japan,10,https://hostelgym.com/city/tokyo,https://stayandlift.com/destinations/tokyo
+Osaka,Japan,10,https://hostelgym.com/city/osaka,https://stayandlift.com/destinations/osaka
+Kyoto,Japan,10,https://hostelgym.com/city/kyoto,https://stayandlift.com/destinations/kyoto
+Fukuoka,Japan,10,https://hostelgym.com/city/fukuoka,https://stayandlift.com/destinations/fukuoka
+Sydney,Australia,10,https://hostelgym.com/city/sydney,https://stayandlift.com/destinations/sydney
+Melbourne,Australia,10,https://hostelgym.com/city/melbourne,https://stayandlift.com/destinations/melbourne
+Cebu,Philippines,7,https://hostelgym.com/city/cebu,https://stayandlift.com/destinations/cebu
+Penang,Malaysia,4,https://hostelgym.com/city/penang,https://stayandlift.com/destinations/penang
+Davao,Philippines,3,https://hostelgym.com/city/davao,https://stayandlift.com/destinations/davao
+Seoul,South Korea,3,https://hostelgym.com/city/seoul,https://stayandlift.com/destinations/seoul
+Ho Chi Minh City,Vietnam,2,https://hostelgym.com/city/ho-chi-minh-city,https://stayandlift.com/destinations/ho-chi-minh-city
+Taipei,Taiwan,2,https://hostelgym.com/city/taipei,https://stayandlift.com/destinations/taipei
+Taoyuan,Taiwan,2,https://hostelgym.com/city/taoyuan,https://stayandlift.com/destinations/taoyuan
+Chiayi,Taiwan,2,https://hostelgym.com/city/chiayi,https://stayandlift.com/destinations/chiayi
+Phuket,Thailand,1,https://hostelgym.com/city/phuket,https://stayandlift.com/destinations/phuket
+New Taipei,Taiwan,1,https://hostelgym.com/city/new-taipei,https://stayandlift.com/destinations/new-taipei
+Tainan,Taiwan,1,https://hostelgym.com/city/tainan,https://stayandlift.com/destinations/tainan
+Goyang,South Korea,1,https://hostelgym.com/city/goyang,https://stayandlift.com/destinations/goyang
+Bali,Indonesia,1,https://hostelgym.com/city/bali,https://stayandlift.com/destinations/bali
